@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUFFALO BURGER</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
+
+
+    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+    <header id="home">
+            <div id="h">
+                <nav>
+                    <ul>
+                    <li><a href="#home"> Home </a></li>
+                    <li><a href="#about"> About </a></li>
+                    <li><a href="#menu"> Menu </a></li>
+                    <li><a href="#offers"> Offers </a></li>
+                    <li><a href="#gallery"> Gallery </a></li>
+                    <li><a href="#contact"> Contact </a></li>
+                    <li><a href="#cart"><img src="img/cart icon.png" alt="icon">  </a></li>
+                    
+                    </ul>
+                </nav>
+            </div>
+            <div class="content">
+                <h1> welcome to food lover restaurant </h1>
+                <p>Here you can find most delicacies food in the world</p>
+                <p id="date"></p>
+            </div>
+        </header>
+        <main>
+            <section id="about">
+                <div class="container">
+                    <div class="title">
+                        <h2>the food lover history</h2>
+                        <p>more than 25+ years of experiance</p>
+                    </div>
+                    <div class="about_content">
+                        <div>
+                            <p>I recently visited Baffalo Burger, and it was a great experience. The burgers were juicy, flavorful, and cooked perfectly. The fries were crispy, and the portions were generous. The staff was friendly and the service was fast. Overall, it’s a great place for delicious, high-quality burgers at a reasonable price.</p>
+                            <p>affalo Burger never disappoints. The menu has plenty of creative options, and each burger feels fresh and well-seasoned. I loved the soft buns and the rich sauces that add an extra kick.</p>
+                        <a href="#" class="lin">Learn More</a>
+                        </div>
+                        <img src="img/home1 (2).jpg" alt="burder">
+                    </div>
+                </div>
+            </section>
+        </main>
+
+    
+    <div id="menu">
+        <div class="top">
+            <h1 class="osmenu">Our Spcial Menu</h1>
+            <p class="om"> order two and get third for free</p>
+        </div>
+        <div class="menu-items">
+            <div class="menu-items-left">
+                <h1 class="type">Burger Sandwiches</h1>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Shiitake Mushroom.webp" alt="Shiitake Mushroom">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Shiitake Mushroom <span class="price">180 EGP</span><button class="buy" onclick="showAlert(); addToCart('Shiitake Mushroom', 180)">Buy</button></h2>
+                    <p class="det">Sautéed mushroom, cheddar cheese, and creamy mayonnaise spread on top of our pure beef burger patty.</p>
+                    
+                </div>
+                </div>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Bacon Mushroom Jack.webp" alt="Bacon Mushroom Jack">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Bacon Mushroom Jack <span class="price">221 EGP</span><button class="buy" onclick="showAlert(); addToCart('Bacon Mushroom Jack', 221)">Buy</button></h2>
+                    <p class="det">Beef bacon with fresh sautéed mushroom, cheddar cheese, and creamy mayonnaise.</p>
+                    
+                </div>
+                </div>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/The Secret Burger.webp" alt="The Secret Burger">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">The Secret Burger <span class="price">331 EGP</span><button class="buy" onclick="showAlert(); addToCart('The Secret Burger', 331)">Buy</button></h2>
+                    <p class="det">Flamed burger patty with crispy onion and BBQ sauce with caramelized onion, topped with crispy secret cheese, and creamy Buffalo sauce.</p>
+                    
+                </div>
+                </div>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Double Jab.webp" alt="Double Jab">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Double Jab <span class="price">232 EGP</span><button class="buy" onclick="showAlert(); addToCart('Double Jab', 232)">Buy</button></h2>
+                    <p class="det">Crispy cheese stuffed with beef bacon, topped with crispy onion, BBQ sauce, grilled burger patty, and smoked cheese sauce with mushroom.</p>
+                    
+                </div>
+                </div>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Truffle Beef Burger.webp" alt="Truffle Beef Burger">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Truffle Beef Burger <span class="price">196 EGP</span><button class="buy" onclick="showAlert(); addToCart('Truffle Beef Burger', 196)">Buy</button> </h2>
+                    <p class="det">Flame grilled burger with Sautéed mushroom, crispy onion, truffle sauce, and cheddar cheese.</p>
+                    
+                </div>
+                </div>
+
+            </div>
+            <div class="menu-items-center">
+                <h1 class="type">Chicken Sandwiches</h1>
+                <div class="item">
+                <div class="left">
+                    <img src="img/Rastafari Chicken.webp" alt="Rastafari Chicken">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Rastafari Chicken <span class="price">182 EGP</span><button class="buy" onclick="showAlert(); addToCart('Rastafari Chicken', 182)">Buy</button> </h2>
+                    <p class="det">Crispy cheddar jalapeño bites, with chicken strips, and creamy Buffalo sauce.</p>
+                    
+                </div>
+                </div>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Chicken Ditch.webp" alt="Chicken Ditch">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Chicken Ditch <span class="price">221 EGP</span><button class="buy" onclick="showAlert(); addToCart('Chicken Ditch', 221)">Buy</button></h2>
+                    <p class="det">Chicken strips topped with beef bacon, sautéed mushroom, cheddar cheese, and our custom Secret sauce.</p>
+                    
+                </div>
+                </div>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Chicken Buster.webp" alt="Chicken Buster">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Chicken Buster <span class="price">169 EGP</span><button class="buy" onclick="showAlert(); addToCart('Chicken Buster', 169)">Buy</button></h2>
+                    <p class="det">Chicken strips with Buffalo sauce and melted cheddar cheese.</p>
+                    
+                </div>
+                </div>
+
+                
+                <h1 class="type">Appetizers</h1>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Cheesy Fries.webp" alt="Cheesy Fries">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Cheesy Fries <span class="price">92 EGP</span><button class="buy" onclick="showAlert(); addToCart('Cheesy Fries', 92)">Buy</button></h2>
+                    <p class="det">Served with BBQ sauce</p>
+                    
+                </div>
+                </div>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Cheese Onion Bomb.webp" alt="Cheese Onion Bomb">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Cheese Onion Bomb <span class="price">76 EGP</span><button class="buy" onclick="showAlert(); addToCart('Cheese Onion Bomb', 76)">Buy</button></h2>
+                    <p class="det">Whole onion rings stuffed with cheese, served with free sauce</p>
+                    
+                </div>
+                </div>
+
+            </div>
+            <div class="menu-items-right">
+                <h1 class="type">Sauces</h1>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Buffalo Sauce Cup.webp" alt="Buffalo Sauce Cup">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Buffalo Sauce Cup <span class="price">10 EGP</span><button class="buy" onclick="showAlert(); addToCart('Buffalo Sauce Cup', 10)">Buy</button></h2>
+                    
+                </div>
+                </div>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Ketchup.webp" alt="Ketchup">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Ketchup <span class="price">10 EGP</span><button class="buy" onclick="showAlert(); addToCart('Ketchup', 10)">Buy</button></h2>
+                    
+                </div>
+                </div>
+
+                <h1 class="type">Desserts</h1>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Blueberry Cheesecake.webp" alt="Blueberry Cheesecake">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Blueberry Cheesecake <span class="price">99 EGP</span><button class="buy" onclick="showAlert(); addToCart('Blueberry Cheesecake', 99)">Buy</button></h2>
+                    
+                </div>
+                </div>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/Lotus Cheesecake.webp" alt="Lotus Cheesecake">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Lotus Cheesecake <span class="price">99 EGP</span><button class="buy" onclick="showAlert(); addToCart('Lotus Cheesecake', 99)">Buy</button></h2>
+                    
+                </div>
+                </div>
+                <h1 class="type">Drinks</h1>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/orange.webp" alt="Orange Juice">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Orange Juice <span class="price">60 EGP</span><button class="buy" onclick="showAlert(); addToCart('Orange Juice', 60)">Buy</button></h2>
+                    
+                </div>
+                </div>
+
+                <div class="item">
+                <div class="left">
+                    <img src="img/water.webp" alt="Water Bottle">
+                </div>
+                <div class="right">
+                    <h2 class="Sandwiches">Water Bottle <span class="price">12 EGP</span><button class="buy" onclick="showAlert(); addToCart('Water Bottle', 12)">Buy</button></h2>
+                    
+                </div>
+                </div>            
+            </div>    
+        </div>
+    </div>
+    
+
+        
+        <section id="offers">
+            <div class="container">
+             <div class="title "> 
+                <h2>our Special offers</h2>
+               <p> More then 25+ years of experiance</p>
+         </div>
+         <div class="offers_items">
+            <div>
+                <img src="img/40.webp" alt="Buffalo Burger">
+                <div>
+                    <h3>BURGER SANDAWICHES </h3>
+                    <p>BUFF BOSS<br> sandwich +v cola</p>
+                    <p> <del> $180.00</del> <span class="primary-text">$139.00</span></p>
+                    <button class="buy" onclick="showAlert(); addToCart('BUFF BOSS', 139)">Buy</button>
+                </div>
+            </div>
+
+
+            <div>
+                <img src="img/66.jpg " alt="Buffalo ">
+                <div>
+                    <h3>BURGER SANDAWICHE </h3>
+                    <p>MIX N MATCH<br> sandwich beef OR chicken + fries +soft drink</p>
+                    <p> <del> $200.00</del> <span class="primary-text">$169.00</span></p>
+                    <button class="buy" onclick="showAlert(); addToCart('MIX N MATCH', 169)">Buy</button>
+                </div>
+            </div>
+
+            <div>
+                <img src="img/21.jpg" alt=" Burger">
+                <div>
+                    <h3>BURGER SANDAWICHES </h3>
+                    <p>TAKE IT CHEESY <br> 2regular sandwich served with large chedder cheese cup</p>
+                    <p> <del> $290.00</del> <span class="primary-text">$250.00</span></p>
+                    <button class="buy" onclick="showAlert(); addToCart('TAKE IT CHEESY', 250)">Buy</button>
+                </div>
+            </div>
+            <div>
+                <img src="img/88.webp " alt="B">
+                <div>
+                    <h3>BURGER SANDAWICHES </h3>
+                    <p>Buy One Get One <br>Buy one combo of selected choices and get one sandwich for free </p>
+                    <p> <del> $350.00</del> <span class="primary-text">$310.00</span></p>
+                    <button class="buy" onclick="showAlert(); addToCart('Buy One Get One', 310)">Buy</button>
+                </div>
+            </div>
+            <div>
+                <img src="img/99.webp " alt="D">
+                <div>
+                    <h3>BURGER SANDAWICHES </h3>
+                    <p>Buff One <br> A Jicy Burger Patty with Cheddar Cheese,Beef Bacon,Crispy Onion Rings with BBQ Sauce</p>
+                    <p> <del> $180.00</del> <span class="primary-text">$150.00</span></p>
+                    <button class="buy" onclick="showAlert(); addToCart('Buff One', 150)">Buy</button>
+                </div>
+            </div>
+
+         </div>
+            </div>
+        </section>
+        
+        <div id="cart">
+        <h1 class="cart-title">Your Cart</h1>
+
+        <table>
+  <tbody id="cart-items"></tbody>
+</table>
+
+<button id="totalBtn">Show Total Price</button>
+<h2 id="totalPrice"></h2>
+        </div>
+        
+
+
+<section id="gallery">
+    <div class="container">
+        <h2>our food Gallery</h2>
+        <div class="img-gallery">
+
+            <img src="img/333.jpg " alt="ee">
+            <img src="img/images.jpg " alt="d">
+            <img src="img/222.jpg " alt="g">
+            <img src=" img/S1aABjvgr-main.jpg " alt="m">
+            <img src="img/111.jpg " alt="f">
+            <img src=" img/download.jpg " alt="s">
+        </div>
+    </div>
+</section>
+ 
+
+ 
+    <section id = "contact">
+  <div class="container">
+    <div class="contact-content">
+        <div class="contact-info">
+            <div>
+                <h3> ADDRESS</h3>
+                <p><i class="fa-solid fa-location-dot"> </i> Alexandria</p>
+                <p> <i class="fa-solid fa-phone"></i> 19914</p>
+                <p> <i class="fa-solid fa-envelope"></i> info@saalinvest.com</p>
+            </div>
+            <div>
+                <h3> WORKING HOURS</h3>
+                <p>8:00 AM to 11:00 PM on Weekdays</p>
+                <p>8:00 AM to 2:00 PM on Weekends</p>
+            </div>
+            <div>
+                <h3>FOLLOW US</h3>
+                <a href="https://www.facebook.com/BuffaloBurger/?locale=ar_AR" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/buffalo_burger/?hl=ar" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://x.com/Buffalo_Burger" target="_blank"><i class="fa-brands fa-x"></i></a>
+            </div>
+        </div>
+            <form>
+                <input type="text" name="name" id="name" placeholder="Full Name" required>
+                <input type="email" name="email" id="email" placeholder="Email Address" required>
+                <input type="text" name="sublect" id="subject" placeholder="Subject" required>
+                <textarea name="Massage" id="Massage" cols="30" rows="10" placeholder="Massage"></textarea>
+                <button type="submit" class="btn" onclick="alert2()"> Send Massage</button>
+            </form>
+    </div>
+
+  </div>
+</section>
+  <script>
+    const today = new Date();
+    const options = { 
+        weekday: 'long', 
+        year: 'numeric', 
+        month: 'long', 
+        day: 'numeric' 
+    };
+
+    document.getElementById("date").innerHTML =
+        "Today: " + today.toLocaleDateString("en-US", options);
+</script>
+</body>
+</html>
